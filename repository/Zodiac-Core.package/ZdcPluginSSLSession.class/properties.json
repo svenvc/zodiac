@@ -1,12 +1,13 @@
 {
-	"commentStamp" : "",
+	"commentStamp" : "2026-12-30T11:42:10.362637+01:00",
 	"super" : "ZdcAbstractSSLSession",
 	"category" : "Zodiac-Core",
 	"classinstvars" : [ ],
 	"pools" : [ ],
 	"classvars" : [ ],
 	"instvars" : [
-		"handle"
+		"handle",
+		"imageSession"
 	],
 	"name" : "ZdcPluginSSLSession",
 	"type" : "normal"

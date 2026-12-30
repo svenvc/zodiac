@@ -1,6 +1,5 @@
 initialization
 initialize
-	"Initialize the receiver"
 
 	super initialize.
 
@@ -11,4 +10,6 @@ initialize
 
 	self finalizationRegistry add: self.
 
-	self logging: false
+	self logging: false.
+	
+	imageSession := Smalltalk session
