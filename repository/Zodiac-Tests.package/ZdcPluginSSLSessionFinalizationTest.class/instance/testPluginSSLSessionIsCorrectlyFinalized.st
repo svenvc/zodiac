@@ -2,6 +2,9 @@ tests
 testPluginSSLSessionIsCorrectlyFinalized
 
 	| previousState afterState |
+	
+	SystemVersion current major < 11 ifTrue: [ ^ self skip ].
+	
 	client := ZnClient new.
 	client url: 'https://www.google.com'.
 	client method: #GET.
